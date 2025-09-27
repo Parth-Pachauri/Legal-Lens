@@ -22,7 +22,7 @@ import {
 import { useNavigate } from "react-router-dom";
 
 export default function Dashboard() {
-  const [contracts, setContracts] = useState([]};
+  const [contracts, setContracts] = useState([]);
     // Sample data for demonstration
     // { 
     //   id: 1,
