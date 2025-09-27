@@ -22,25 +22,17 @@ import {
 import { useNavigate } from "react-router-dom";
 
 export default function Dashboard() {
-  const [contracts, setContracts] = useState([
+  const [contracts, setContracts] = useState([]);
     // Sample data for demonstration
-    { 
-      id: 1,
-      name: "Service Agreement 2024.pdf", 
-      date: "2024-08-15",
-      status: "active",
-      type: "service",
-      size: "2.4 MB"
-    },
-    { 
-      id: 2,
-      name: "NDA - TechCorp.pdf", 
-      date: "2024-08-10",
-      status: "pending",
-      type: "nda",
-      size: "1.1 MB"
-    }
-  ]);
+    // { 
+    //   id: 1,
+    //   name: "Service Agreement 2024.pdf", 
+    //   date: "2024-08-15",
+    //   status: "active",
+    //   type: "service",
+    //   size: "2.4 MB"
+    // }
+
   const [loading, setLoading] = useState(false);
   const [searchTerm, setSearchTerm] = useState("");
   const [filterStatus, setFilterStatus] = useState("all");
