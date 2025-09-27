@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-legallens-dev-0658c-authRole",
+      "UnauthRoleArn": "arn:aws:iam::730335192948:role/amplify-legallens-dev-0658c-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::730335192948:role/amplify-legallens-dev-0658c-authRole",
+      "Region": "ap-south-1",
+      "DeploymentBucketName": "amplify-legallens-dev-0658c-deployment",
+      "UnauthRoleName": "amplify-legallens-dev-0658c-unauthRole",
+      "StackName": "amplify-legallens-dev-0658c",
+      "StackId": "arn:aws:cloudformation:ap-south-1:730335192948:stack/amplify-legallens-dev-0658c/5bda4dc0-9bd8-11f0-977c-0ac1b711f8b3",
+      "AmplifyAppId": "d1gszf5vzegr6x"
+    },
+    "categories": {
+      "auth": {
+        "legallens410e652d": {}
+      }
+    }
+  }
+}
